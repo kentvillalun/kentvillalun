@@ -87,7 +87,6 @@ A real-time bus tracking and seat availability PWA backed by IoT sensors, built 
 
 ## Currently
 
-- Preparing for my capstone defense and manuscript for EcoAid
 - Building Momo, a productivity app (early stage)
 
 ## Tools, libraries, technologies, and frameworks I work with
