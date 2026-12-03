@@ -3,11 +3,13 @@
 <!-- <p align="left"><b>Full-Stack Developer</b> | React, Next.js, Node.js, PostgreSQL | Open to Internship &amp; Freelance Work</p> -->
 
 <p align="left">
-I'm a graduating BS Information Technology student from Ilocos Sur, Philippines, building full-stack web apps that are meant to be used, not just submitted.
+I'm a graduating BS Information Technology student from Ilocos Sur, Philippines. I build full-stack web apps with React, Next.js, Node/Express, and PostgreSQL, and I build them to be used, not just submitted.
 <br><br>
-I care about the user's experience, even on small interactions, and I plan before I build: every feature starts with the schema and the actual requirements, not with code. I also care about code that is clean, readable, and optimized, not just working.
+I work by one principle: <i>engineer by mindset, designer by habit.</i> The engineer in me plans before building. Every feature starts with the schema and the actual requirements, and I want my code readable and easy to maintain, not clever. The designer in me keeps the user in mind, down to how the smallest interactions feel.
 <br><br>
-Outside of code, I'm the class mayor and a graphic artist in my college's IT student organization. I'm looking for internship opportunities and freelance projects where I can keep building and grow toward a career as a software engineer.
+I also believe the best way to grow is to take on challenges instead of waiting for the right time to learn something. That's why I keep joining IT competitions, hackathons, and pitching events. Each one forces me to learn something new fast, and each one connects me with people I can learn from. Busina came out of that: the concept lost at the Philippine Startup Challenge, then my team rebuilt it in about four days and won Champion at the 15th IT Skills Olympics.
+<br><br>
+Right now I'm growing toward software engineering and mobile development with React Native, and I'm open to freelance projects.
 </p>
 
 <div align="left">
@@ -24,6 +26,7 @@ Outside of code, I'm the class mayor and a graphic artist in my college's IT stu
       height="40"
       alt="portfolio logo"
     />
+  </a>
 </div>
 
 ## Featured Projects
@@ -55,27 +58,29 @@ A full-stack, barangay-level recyclable waste management PWA. Residents submit p
   </a>
 </div>
 
-### SplitPals
-A bill-splitting PWA for groups, deployed live on Vercel and maintained based on real usage and feedback.
+### Busina (IT Skills Olympics Champion)
+A real-time bus tracking and seat availability PWA backed by IoT sensors, built for commuters on the Laoag–Vigan route where buses have no fixed stops. Commuters can see where a bus is, when it will reach them, and whether it will have a seat.
 
-- Receipt scanner powered by the Claude API: photograph a receipt, the AI extracts items and prices, and you edit them before assigning to people
-- Schema of User, Bill, Person, and Item, with totals derived on the fly instead of stored
-- Multi-step registration and an animated onboarding carousel
-- **Stack:** Next.js (App Router), Supabase, Tailwind CSS, Framer Motion
+- Won Champion in the IoT Application Development category at the 15th IT Skills Olympics (University of Makati), representing my university
+- Led software and product on a 3-person team: finalized the functional requirements, then built the Next.js PWA and the Express/PostgreSQL backend, while my teammate built the IoT hardware
+- Passenger counts come from two doorway IR sensors, and seat availability comes from separate seat sensors, so the app never overstates capacity
+- Built in about 4 days after the same concept lost at the Philippine Startup Challenge, and re-scoped the hardware to a miniature when components ran short
+- **Stack:** Next.js, Node.js/Express, PostgreSQL, Prisma, Tailwind CSS, Arduino IDE (IoT side)
+- **Status:** competition build complete; the backend is not currently deployed
 
 <div align="left">
-  <a href="https://splitpals-ph.vercel.app/" target="_blank">
+  <a href="https://gobusina.vercel.app/get" target="_blank">
     <img
-      src="https://img.shields.io/static/v1?message=Live%20App&logo=vercel&label=&color=000000&logoColor=white&labelColor=&style=for-the-badge"
+      src="https://img.shields.io/static/v1?message=Landing%20Page&logo=vercel&label=&color=000000&logoColor=white&labelColor=&style=for-the-badge"
       height="32"
-      alt="SplitPals live app"
+      alt="Busina landing page"
     />
   </a>
-  <a href="https://github.com/kentvillalun/splitpals" target="_blank">
+  <a href="https://github.com/kentvillalun/busina" target="_blank">
     <img
       src="https://img.shields.io/static/v1?message=Repository&logo=github&label=&color=24292E&logoColor=white&labelColor=&style=for-the-badge"
       height="32"
-      alt="SplitPals repository"
+      alt="Busina repository"
     />
   </a>
 </div>
